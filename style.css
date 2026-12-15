@@ -216,22 +216,48 @@ span{
     margin: 2rem 0 3rem;
 }
 
+.education-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.education-item {
+    background: var(--bg-color);
+    padding: 1.6rem 2rem;
+    border-radius: 1.2rem;
+    border-left: .4rem solid var(--main-color);
+}
+
+.education-item h4 {
+    font-size: 1.8rem;
+    color: var(--text-color);
+    margin-bottom: .4rem;
+}
+
+.education-item p {
+    font-size: 1.5rem;
+    margin: 0;
+    color: #cbd5e1;
+}
+
 .projects h2{
     margin-bottom: 5rem;
 }
 
 .projects-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 2rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
 }
 
 .projects-container .projects-box {
-    flex: 1 1 30rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     background: var(--snd-bg-color);
-    padding: 3rem 2rem 4rem;
+    padding: 3rem 2.5rem;
     border-radius: 2rem;
     text-align: center;
     border: .2rem solid var(--bg-color);
@@ -249,12 +275,32 @@ span{
 } 
 
 .projects-box h3{
-    font-size: 2.6rem;
+    font-size: 2.4rem;
+    margin-bottom: 1.2rem;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .8rem;
+    margin-bottom: 1.5rem;
+}
+
+.project-tags span {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--main-color);
+    background: rgba(89, 178, 244, 0.12);
+    border: .1rem solid rgba(89, 178, 244, 0.35);
+    padding: .35rem 1rem;
+    border-radius: 2rem;
 }
 
 .projects-box p{
     font-size: 1.6rem;
-    margin: 1rem 0 3rem;
+    line-height: 1.6;
+    margin: 0 0 2.5rem;
 }
 
 .projects-box .btn-container {
@@ -500,6 +546,10 @@ span{
         margin-bottom: 3rem;
     }
 
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
     .skills h2 {
         margin-bottom: 3rem;
     }
@@ -549,15 +599,17 @@ span{
 
 .experience-container {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
+    gap: 2.5rem;
 }
 
 .experience-box {
     background: var(--snd-bg-color);
     padding: 3rem;
     border-radius: 2rem;
-    max-width: 800px;
+    width: 100%;
+    max-width: 850px;
     border: .2rem solid var(--bg-color);
     transition: .5s ease;
 }
@@ -574,13 +626,22 @@ span{
 
 .experience-box h4 {
     font-size: 1.6rem;
-    margin: 1rem 0;
+    margin: .8rem 0 1.4rem;
     color: var(--text-color);
 }
 
-.experience-box p {
+.experience-box p,
+.experience-box li {
     font-size: 1.6rem;
     line-height: 1.7;
+}
+
+.experience-box ul {
+    padding-left: 2rem;
+}
+
+.experience-box li {
+    margin-bottom: .6rem;
 }
 
 

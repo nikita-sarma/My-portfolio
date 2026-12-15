@@ -29,7 +29,7 @@ menuIcon.onclick = () => {
 
 /*==================== typing animation ====================*/
 const typed = new Typed('.multiple-text', {
-    strings: ['Web Developer', 'B.Tech Student', 'AI/ML Enthusiast'],
+    strings: ['Tech Fellow', 'Full-Stack Developer', 'AI/ML Enthusiast'],
     typeSpeed: 100,
     backSpeed: 100,
     backDelay: 1000,
@@ -45,7 +45,7 @@ ScrollReveal({
 });
 
 ScrollReveal().reveal('.home-content, .heading', { origin: 'top' });
-ScrollReveal().reveal('.home-img, .projects-container, .skills-container, .contact-buttons', { origin: 'bottom' });
+ScrollReveal().reveal('.home-img, .projects-container, .experience-container, .skills-container, .contact-buttons', { origin: 'bottom' });
 ScrollReveal().reveal('.home-content h1', { origin: 'left' });
 ScrollReveal().reveal('.home-content p', { origin: 'right' });
 
